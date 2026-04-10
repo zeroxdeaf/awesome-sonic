@@ -89,6 +89,7 @@ Welcome to the **Awesome Sonic** list! This is a community-driven initiative to 
   - [Sonic Community Telegram](https://t.me/@Sonic_English)
   - [Soniclabs X](https://x.com/SonicLabs)
   - [Blog](https://blog.soniclabs.com/)
+- [LearnAI — Sonic L2 Course](https://www.uselearnai.com/chat?topic=Sonic+L2) — AI-powered interactive course on the Sonic blockchain L2: architecture, DeFi ecosystem, validators, and getting started as a developer or user
   - [linktr.ee](https://linktr.ee/soniclabs)
 - **Hackathons & Events:**
   - [Sonic Summit](https://www.soniclabs.com/summit) - Most recent Sonic Summit in Vienna
