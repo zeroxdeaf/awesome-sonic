@@ -66,6 +66,7 @@ Welcome to the **Awesome Sonic** list! This is a community-driven initiative to 
 ## 🔑 Wallets & Bridges
 
 - [Sonic Bridge](https://my.soniclabs.com/bridge) - Selection of bridging options from the Soniclabs team
+- [Bitpont](https://www.bitpont.com/bridge/networks/evm-146/) - Browse routes into and out of Sonic by token and destination network.
 
 ---
 
